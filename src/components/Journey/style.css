@@ -244,3 +244,10 @@
     padding-top: calc(var(--nav-height) + 0.5rem);
   }
 }
+
+/* sete capítulos não cabem com 44px em telas de 320px */
+@media (max-width: 359px) {
+  .journey__nav button {
+    min-width: 40px;
+  }
+}

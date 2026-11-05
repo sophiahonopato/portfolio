@@ -14,6 +14,7 @@ const MILESTONES = [
   { year: "2026", title: "Minha virada de chave", text: "Em 2026 comecei a programar na prática e fazer muitos projetos fullstack e fechar contratos reais" },
   { year: "2026", title: "Comunidades e Eventos tech", text: "Comecei a me envolver com eventos e comunidades de tecnologia, virou parte da rotina criar conteúdo para as comunidades e ir para eventos tech antes da aula." },
   { year: "2026", title: "Criação de conteúdo", text: "Passei a compartilhar meu processo de aprendizado publicamente, e ajudar pessoas da comunidade a se desenvolverem" },
+  { year: "2026", title: "Fundei a LOUDER®", text: "Criei minha própria empresa de marketing junto com a Raquel Machado, unindo marketing, finanças, sites e sistemas para fazer marcas serem ouvidas." },
   { year: "2026", title: "Always building", text: "Seguindo em construção — novos projetos, novas experiências." },
 ];
 

@@ -65,4 +65,30 @@ export const projects = [
     image: "/projects/pauloadvocacia.jpg",
     url: "https://pauloadvocacia.vercel.app",
   },
+  {
+    id: "06",
+    slug: "yukioyoshimura",
+    name: "Yukio Yoshimura",
+    category: "Consultoria",
+    stack: ["React", "JavaScript", "CSS"],
+    description:
+      "Site do consultor Yukio Yoshimura, especialista em lavanderias autônomas, com uma máquina de lavar 3D interativa na home e apresentação das soluções, do método e dos depoimentos.",
+    color: "#3fa3db",
+    // print salvo em public/projects/
+    image: "/projects/yukioyoshimura.jpg",
+    url: "https://yukioyoshimura.vercel.app",
+  },
+  {
+    id: "07",
+    slug: "madebylouder",
+    name: "LOUDER®",
+    category: "Marketing",
+    stack: ["React", "JavaScript", "CSS"],
+    description:
+      "Site da LOUDER®, a empresa de marketing que eu fundei, unindo marketing, finanças, sites e sistemas para fazer marcas serem ouvidas.",
+    color: "#000000",
+    // print salvo em public/projects/
+    image: "/projects/madebylouder.jpg",
+    url: "https://madebylouder.vercel.app",
+  },
 ];
