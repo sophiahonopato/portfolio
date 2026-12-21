@@ -9,13 +9,13 @@ gsap.registerPlugin(ScrollTrigger);
 const Journey3D = lazy(() => import("./Journey3D"));
 
 const MILESTONES = [
-  { year: "2025", title: "Primeira vez que eu faço um curso exclusivo de programação", text: "Comecei fazendo um curso de programação em novembro de 2025 para desenvolvimento web, aonde aprendi muitas habilidades e desde lá não parei mais kk." },
-  { year: "2025", title: "Fazendo muitos cursos", text: "O final do ano eu estudei muito a parte teória e aprendi muitas coisas em cursos online gratuitos." },
-  { year: "2026", title: "Minha virada de chave", text: "Em 2026 comecei a programar na prática e fazer muitos projetos fullstack e fechar contratos reais" },
-  { year: "2026", title: "Comunidades e Eventos tech", text: "Comecei a me envolver com eventos e comunidades de tecnologia, virou parte da rotina criar conteúdo para as comunidades e ir para eventos tech antes da aula." },
-  { year: "2026", title: "Criação de conteúdo", text: "Passei a compartilhar meu processo de aprendizado publicamente, e ajudar pessoas da comunidade a se desenvolverem" },
-  { year: "2026", title: "Fundei a LOUDER®", text: "Criei minha própria empresa de marketing junto com a Raquel Machado, unindo marketing, finanças, sites e sistemas para fazer marcas serem ouvidas." },
-  { year: "2026", title: "Always building", text: "Seguindo em construção — novos projetos, novas experiências." },
+  { year: "2025", title: "Primeiro passo na programação", text: "Em novembro de 2025 iniciei minha formação em desenvolvimento web, construindo a base técnica que guia meu trabalho até hoje." },
+  { year: "2025", title: "Aprofundando os fundamentos", text: "Dediquei o fim do ano aos estudos teóricos, concluindo diversos cursos online e consolidando os fundamentos da programação." },
+  { year: "2026", title: "Da teoria à prática", text: "Passei a desenvolver projetos fullstack e a atender clientes reais, aplicando o que aprendi em contextos profissionais." },
+  { year: "2026", title: "Comunidades e eventos", text: "Passei a integrar comunidades de tecnologia e a participar ativamente de eventos do setor, contribuindo com conteúdo e trocas de conhecimento." },
+  { year: "2026", title: "Criação de conteúdo", text: "Comecei a compartilhar meu processo de aprendizado publicamente, apoiando outras pessoas da comunidade em seu desenvolvimento." },
+  { year: "2026", title: "Fundação da LOUDER®", text: "Cofundei, ao lado de Raquel Machado, uma empresa que une marketing, finanças, sites e sistemas para fazer marcas serem ouvidas." },
+  { year: "2026", title: "Em constante evolução", text: "Sigo construindo: novos projetos, novos desafios e aprendizado contínuo." },
 ];
 
 // quanto de scroll (em alturas de tela) leva de um portal ao próximo
