@@ -4,7 +4,6 @@ import { lockScroll, scrollToTarget } from "../../lib/scroll";
 import "./style.css";
 
 const LINKS = [
-  { label: "Projetos", href: "#work" },
   { label: "Jornada", href: "#journey" },
   { label: "Quem sou eu?", href: "#beyond-code" },
   { label: "Contato", href: "#contact" },

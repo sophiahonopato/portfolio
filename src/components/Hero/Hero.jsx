@@ -64,7 +64,7 @@ export default function Hero() {
         scrub: 1,
         pin: stickyRef.current,
         invalidateOnRefresh: true,
-        // Primeira seção da página: é medida antes de Projects (2) e Journey (1).
+        // Primeira seção da página: é medida antes das outras seções pinadas.
         refreshPriority: 3,
         onUpdate: (self) => {
           progressRef.current = self.progress;

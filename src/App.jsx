@@ -7,7 +7,6 @@ import Cursor from "./components/Cursor/Cursor";
 import Nav from "./components/Nav/Nav";
 import Hero from "./components/Hero/Hero";
 import Identity from "./components/Identity/Identity";
-import Projects from "./components/Work/Projects";
 import Journey from "./components/Journey/Journey";
 import BeyondCode from "./components/BeyondCode/BeyondCode";
 import Contact from "./components/Contact/Contact";
@@ -101,7 +100,6 @@ export default function App() {
       <main>
         <Hero />
         <Identity />
-        <Projects />
         <Journey />
         <BeyondCode />
         <Contact />
